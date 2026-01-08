@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product List</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f0f2f5; 
+            padding: 40px 20px;
+            display: flex;
+            justify-content: center;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 850px;
+            background-color: #f9f9f9; 
+            border-radius: 4px; 
+            padding: 30px;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+        }
+
+        h3 {
+            font-size: 24px;
+            color: #2b7fff;
+            margin-bottom: 25px;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            font-weight: 600;
+        }
+
+        h3::before {
+            content: "🧺";
+            font-size: 26px;
+        }
+
+        #product-list {
+            list-style: none;
+        
+            border: 1px solid #e0e0e0; 
+            border-bottom: none; 
+            background-color: white; 
+        }
+
+        .product-item {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 12px 20px;
+            border-bottom: 1px solid #e0e0e0; 
+        }
+
+        .product-info {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .product-icon {
+            font-size: 18px;
+            display: flex;
+            align-items: center;
+        }
+
+        .product-name {
+            font-size: 16px;
+            font-weight: bold;
+            color: #333;
+        }
+
+        .product-category {
+            font-size: 15px;
+            color: #999;
+            font-weight: normal;
+            margin-left: 5px;
+        }
+
+        .product-price {
+            background-color: #1a73e8;
+            color: white;
+            padding: 2px 12px;
+            border-radius: 12px;
+            font-size: 13px;
+            font-weight: bold;
+            min-width: 50px;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h3>Product List</h3>
+        <ul id="product-list">
+            </ul>
+    </div>
+
+    <script src="index.js"></script>
+</body>
+</html>
